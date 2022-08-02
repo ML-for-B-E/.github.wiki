@@ -1,6 +1,6 @@
 We assume here a Linux environnement for the CLI.
 
-* Put yourself at the root of project. Depending of your current working directory, you may have to adjust `cd deep-learning-course` 
+* Put yourself at the root of project. Depending of your current working directory, you may have to adjust `cd <foldername>` 
 * Run the command `python3 -m venv venv`
 * Activate the venv: `source venv/bin/activate`
 * Upgrade pip if needed `pip install --upgrade pip`
