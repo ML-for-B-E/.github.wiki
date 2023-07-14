@@ -13,7 +13,6 @@ But students will reach 130 this year. We need more instructors. Discuss with Es
 ### Instructors
 - the Github repo? -> send an invite to collaborate on the organisation [ML-for-BE](https://github.com/ML-for-B-E)
 - the data on GCP? -> create an access token for the team?
-will I have to send an invite to each of them?
 
 ### Students
 - Prepare the Benin Excellence laptops before the course
