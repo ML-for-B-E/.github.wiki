@@ -35,7 +35,7 @@ Prerequisite: ...
 # setup your access to Cloud resources (namely storage)
 - ask @akouete-kpakpo to provide you an authentication key in JSON format
 - store it in a known place, for instance `~/.auth/<project_id>-<private_key_id>.json`
-- store this path in an environment variable `GOOGLE_APPLICATION_CREDENTIALS`
+- store this path in an environment variable named `GOOGLE_APPLICATION_CREDENTIALS`
 - so that the environment variable `GOOGLE_APPLICATION_CREDENTIALS` has permanently this value, copy the line below in your `~/.bashrc`
 ```bash
 export AUTH_PATH="~/.auth"
