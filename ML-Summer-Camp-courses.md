@@ -32,6 +32,17 @@ Prerequisite: ...
 
   References: https://queirozf.com/entries/jupyter-kernels-how-to-add-change-remove.
 
+# setup your access to Cloud resources (namely storage)
+- ask @akouete-kpakpo to provide you an authentication key in JSON format
+- store it in a known place, for instance `~/.auth/<project_id>-<private_key_id>.json`
+- store this path in an environment variable `GOOGLE_APPLICATION_CREDENTIALS`
+- so that the environment variable `GOOGLE_APPLICATION_CREDENTIALS` has permanently this value, copy the line below in your `~/.bashrc`
+```bash
+export AUTH_PATH="~/.auth"
+export GOOGLE_APPLICATION_CREDENTIALS="$AUTH_PATH/<project_id>-<private_key_id>.json"
+```
+- test that the output of this command `cat $GOOGLE_APPLICATION_CREDENTIALS` is the content of the authentication json
+
 # Launch your notebook
 14. You can now open a notebook by running `jupyter notebook --no-browser`
 14. Select the kernel `venv` to run the notebook.
