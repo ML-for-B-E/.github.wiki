@@ -1,6 +1,8 @@
 # Clone the package
 Prerequisite: ...
 
+0. We recommend to use SSH protocol if you want to contribute to a project. To do so, follow [these instructions](https://docs.github.com/fr/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to setup your SSH key
+
 1. go to our home [page](https://github.com/ML-for-B-E)
 
 2. click on repositories
