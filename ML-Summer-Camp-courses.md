@@ -44,5 +44,5 @@ export GOOGLE_APPLICATION_CREDENTIALS="$AUTH_PATH/<project_id>-<private_key_id>.
 - test that the output of this command `cat $GOOGLE_APPLICATION_CREDENTIALS` is the content of the authentication json
 
 # Launch your notebook
-14. You can now open a notebook by running `jupyter notebook --no-browser`
+14. You can now open a notebook by running `python3 -m notebook` (or `jupyter notebook --no-browser`) 
 14. Select the kernel `venv` to run the notebook.
